@@ -5,41 +5,41 @@
       "last_modified": "2026-12-11T21:24:11Z",
       "resolved": "github:NixOS/nixpkgs/5845f98838c97f955775009bea141c8e442b692c?lastModified=1797024251&narHash=sha256-9VCZAHS3oQT7vzDKhjNkBHUmtvBx%2F83xRaDsR0%2BqYyc%3D"
     },
-    "pnpm@11.22.0": {
-      "last_modified": "2026-09-02T18:03:51Z",
-      "resolved": "github:NixOS/nixpkgs/9387b3fcc0c23c86661636da63faabad4235a0a6#pnpm",
+    "pnpm@12.3.4": {
+      "last_modified": "2026-10-03T07:08:11Z",
+      "resolved": "github:NixOS/nixpkgs/73e728ddb6b7a12d18808f510813a13ee1fe4cce#pnpm",
       "source": "devbox-search",
-      "version": "11.22.0",
+      "version": "12.3.4",
       "systems": {
         "aarch64-darwin": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/z0rlx5672gdlfb3830irk026yfwz8kyp-pnpm-11.22.0",
+              "path": "/nix/store/920bbmmbq2814n4kix1y955cq5p1pl8y-pnpm-12.3.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/z0rlx5672gdlfb3830irk026yfwz8kyp-pnpm-11.22.0"
+          "store_path": "/nix/store/920bbmmbq2814n4kix1y955cq5p1pl8y-pnpm-12.3.4"
         },
         "aarch64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/ym3qz78cr56fcc28v3d6paxnjs9v5gqw-pnpm-11.22.0",
+              "path": "/nix/store/qqkz5hznhdx70smjb5lrka633h2qhfbd-pnpm-12.3.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/ym3qz78cr56fcc28v3d6paxnjs9v5gqw-pnpm-11.22.0"
+          "store_path": "/nix/store/qqkz5hznhdx70smjb5lrka633h2qhfbd-pnpm-12.3.4"
         },
         "x86_64-linux": {
           "outputs": [
             {
               "name": "out",
-              "path": "/nix/store/33x60qag0i4ri26wvvkp4lb3hhqw6fsc-pnpm-11.22.0",
+              "path": "/nix/store/vlics4j96033dphx4kdfax0y2wjc84gm-pnpm-12.3.4",
               "default": true
             }
           ],
-          "store_path": "/nix/store/33x60qag0i4ri26wvvkp4lb3hhqw6fsc-pnpm-11.22.0"
+          "store_path": "/nix/store/vlics4j96033dphx4kdfax0y2wjc84gm-pnpm-12.3.4"
         }
       }
     },
